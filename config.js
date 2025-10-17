@@ -1,0 +1,3 @@
+module.exports = {
+    OpenAIAPIKey: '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'
+};
